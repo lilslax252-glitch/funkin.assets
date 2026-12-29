@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="BAR_assetsBeast.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="beast0000" x="0" y="0" width="2026" height="503" frameX="0" frameY="-2" frameWidth="2029" frameHeight="506"/>
+	<SubTexture name="beast0001" x="0" y="0" width="2026" height="503" frameX="0" frameY="-2" frameWidth="2029" frameHeight="506"/>
+	<SubTexture name="beast0002" x="0" y="503" width="2029" height="505" frameX="0" frameY="-1" frameWidth="2029" frameHeight="506"/>
+	<SubTexture name="beast0003" x="0" y="503" width="2029" height="505" frameX="0" frameY="-1" frameWidth="2029" frameHeight="506"/>
+	<SubTexture name="beast0004" x="0" y="1008" width="2028" height="506" frameX="0" frameY="0" frameWidth="2029" frameHeight="506"/>
+	<SubTexture name="beast0005" x="0" y="1008" width="2028" height="506" frameX="0" frameY="0" frameWidth="2029" frameHeight="506"/>
+</TextureAtlas>

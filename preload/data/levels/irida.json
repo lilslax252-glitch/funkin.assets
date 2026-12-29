@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "name": "IRIDA V4",
+  "titleAsset": "storymenu/titles/week1",
+  "props": [],
+  "background": "#000000",
+  "songs": ["irida"]
+}

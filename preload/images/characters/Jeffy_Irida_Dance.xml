@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="HopHop.png">
+<SubTexture name="HopDance0000" x="1725" y="0" width="634" height="638" frameX="0" frameY="-34" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0001" x="1725" y="0" width="634" height="638" frameX="0" frameY="-34" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0002" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0003" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0004" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0005" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0006" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0007" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0008" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0009" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0010" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0011" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0012" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0013" x="614" y="672" width="618" height="646" frameX="-8" frameY="-26" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0014" x="0" y="672" width="614" height="648" frameX="-10" frameY="-24" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0015" x="0" y="672" width="614" height="648" frameX="-10" frameY="-24" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0016" x="0" y="0" width="571" height="672" frameX="-31" frameY="0" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0017" x="0" y="0" width="571" height="672" frameX="-31" frameY="0" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0018" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0019" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0020" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0021" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0022" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0023" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0024" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0025" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0026" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0027" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0028" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0029" x="571" y="0" width="575" height="671" frameX="-29" frameY="-1" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0030" x="1146" y="0" width="579" height="668" frameX="-27" frameY="-4" frameWidth="632" frameHeight="670" />
+<SubTexture name="HopDance0031" x="1146" y="0" width="579" height="668" frameX="-27" frameY="-4" frameWidth="632" frameHeight="670" />
+</TextureAtlas>

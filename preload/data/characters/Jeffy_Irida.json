@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Irida",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Irida",
+  "scale": 0.95,
+  "healthIcon": {
+    "id": "icon-Jeffy_Irida"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Jimmy Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Jimmy Left",
+      "offsets": [
+        499,
+        -112
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Jimmy Down",
+      "offsets": [
+        -130,
+        -138
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Jimmy Up",
+      "offsets": [
+        -135,
+        30
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Jimmy Right",
+      "offsets": [
+        -137,
+        -122
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

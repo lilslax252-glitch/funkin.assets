@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Jeffy_Cartoon_Transform.png">
+	<SubTexture name="Jeffy_Turns_Evil0000" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0001" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0002" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0003" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0004" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0005" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0006" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0007" x="1952" y="3381" width="565" height="959" frameX="0" frameY="-259" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0008" x="0" y="5050" width="550" height="943" frameX="-15" frameY="-275" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0009" x="0" y="5050" width="550" height="943" frameX="-15" frameY="-275" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0010" x="0" y="5050" width="550" height="943" frameX="-15" frameY="-275" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0011" x="552" y="5050" width="1919" height="906" frameX="-85" frameY="-312" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0012" x="552" y="5050" width="1919" height="906" frameX="-85" frameY="-312" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0013" x="552" y="5050" width="1919" height="906" frameX="-85" frameY="-312" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0014" x="0" y="3381" width="1950" height="1667" frameX="-87" frameY="-309" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0015" x="0" y="3381" width="1950" height="1667" frameX="-87" frameY="-309" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0016" x="0" y="3381" width="1950" height="1667" frameX="-87" frameY="-309" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0017" x="0" y="0" width="1952" height="1689" frameX="-97" frameY="-288" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0018" x="0" y="0" width="1952" height="1689" frameX="-97" frameY="-288" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0019" x="0" y="0" width="1952" height="1689" frameX="-97" frameY="-288" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0020" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0021" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0022" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0023" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0024" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0025" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0026" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0027" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0028" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0029" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+	<SubTexture name="Jeffy_Turns_Evil0030" x="0" y="1691" width="1948" height="1688" frameX="-101" frameY="-292" frameWidth="2051" frameHeight="1980"/>
+</TextureAtlas>

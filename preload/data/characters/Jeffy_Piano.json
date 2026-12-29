@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Piano",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Piano",
+  "scale": 0.72,
+  "healthIcon": {
+    "id": "icon-Jeffy_Piano"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        166,
+        -20
+      ],
+      "looped": false,
+      "fps": 34
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        -86,
+        -56
+      ],
+      "looped": false,
+      "fps": 34
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        -110,
+        169
+      ],
+      "looped": false,
+      "fps": 34
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "offsets": [
+        -56,
+        -28
+      ],
+      "looped": false,
+      "fps": 34
+    }
+  ]
+}

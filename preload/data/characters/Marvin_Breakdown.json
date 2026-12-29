@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Breakdown",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Breakdown",
+  "scale": 1.0,
+  "healthIcon": {
+    "id": "icon-Marvin_Breakdown"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Marfvas",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        8,
+        1
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        12,
+        -10
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        -1,
+        16
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "offsets": [
+        -6,
+        3
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "Misser",
+      "offsets": [
+        44,
+        47
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "Misser",
+      "offsets": [
+        32,
+        32
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "Misser",
+      "offsets": [
+        35,
+        55
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "Misser",
+      "offsets": [
+        25,
+        49
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

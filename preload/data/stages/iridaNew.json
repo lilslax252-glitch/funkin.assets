@@ -1,0 +1,87 @@
+{
+  "version": "1.0.0",
+  "name": "Irida",
+  "cameraZoom": 0.9,
+  "props": [
+    {
+      "name": "p1_Portal",
+      "assetPath": "stages/p1/P1_Portal",
+      "position": [
+        -760,
+        -1380
+      ],
+      "scroll": [
+        0.35,
+        0.35
+      ]
+    },
+    {
+      "name": "p1_Background",
+      "assetPath": "stages/p1/P1_Background",
+      "position": [
+        -980,
+        -1180
+      ],
+      "scroll": [
+        0.75,
+        0.75
+      ]
+    },
+    {
+      "name": "p1_Thorns",
+      "assetPath": "stages/p1/P1_Thorns",
+      "position": [
+        -880,
+        -1180
+      ],
+      "scroll": [
+        0.78,
+        0.78
+      ]
+    },
+    {
+      "name": "p1_Platform",
+      "assetPath": "stages/p1/P1_Platform",
+      "position": [
+        -890,
+        -1180
+      ],
+      "scroll": [
+        1.0,
+        1.0
+      ]
+    }
+  ],
+  "characters": {
+    "bf": {
+      "position": [
+        1463,
+        45
+      ],
+      "cameraOffsets": [
+        -100,
+        -100
+      ]
+    },
+    "dad": {
+      "position": [
+        363,
+        -30
+      ],
+      "cameraOffsets": [
+        150,
+        -100
+      ]
+    },
+    "gf": {
+      "position": [
+        800,
+        -100
+      ],
+      "cameraOffsets": [
+        0,
+        0
+      ]
+    }
+  }
+}

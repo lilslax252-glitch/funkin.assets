@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="P3_EndTransition.png">
+	<SubTexture name="Ninny instance 10000" x="2579" y="2887" width="231" height="47" frameX="-210" frameY="-673" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10001" x="2579" y="2887" width="231" height="47" frameX="-210" frameY="-673" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10002" x="2132" y="2887" width="445" height="117" frameX="-112" frameY="-603" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10003" x="2132" y="2887" width="445" height="117" frameX="-112" frameY="-603" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10004" x="1115" y="2887" width="1015" height="527" frameX="-36" frameY="-193" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10005" x="1115" y="2887" width="1015" height="527" frameX="-36" frameY="-193" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10006" x="0" y="2887" width="1113" height="637" frameX="-84" frameY="-83" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10007" x="0" y="2887" width="1113" height="637" frameX="-84" frameY="-83" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10008" x="2557" y="2166" width="1227" height="695" frameX="-39" frameY="-25" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10009" x="2557" y="2166" width="1227" height="695" frameX="-39" frameY="-25" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10010" x="1282" y="2166" width="1273" height="702" frameX="-7" frameY="-18" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10011" x="1282" y="2166" width="1273" height="702" frameX="-7" frameY="-18" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10012" x="0" y="2166" width="1280" height="719" frameX="0" frameY="-1" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10013" x="0" y="2166" width="1280" height="719" frameX="0" frameY="-1" frameWidth="1280" frameHeight="720"/>
+	<SubTexture name="Ninny instance 10014" x="0" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10015" x="0" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10016" x="1282" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10017" x="1282" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10018" x="2564" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10019" x="2564" y="0" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10020" x="0" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10021" x="0" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10022" x="1282" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10023" x="1282" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10024" x="2564" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10025" x="2564" y="722" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10026" x="0" y="1444" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10027" x="0" y="1444" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10028" x="1282" y="1444" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10029" x="1282" y="1444" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10030" x="2564" y="1444" width="1280" height="720"/>
+	<SubTexture name="Ninny instance 10031" x="2564" y="1444" width="1280" height="720"/>
+</TextureAtlas>

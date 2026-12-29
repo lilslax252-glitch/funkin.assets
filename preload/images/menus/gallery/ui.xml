@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ui.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="category" x="0" y="0" width="570" height="76"/>
+	<SubTexture name="idlearrow" x="570" y="0" width="180" height="73"/>
+	<SubTexture name="pressedarrow" x="750" y="0" width="180" height="73"/>
+</TextureAtlas>

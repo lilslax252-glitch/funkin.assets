@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="icon.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="JimmyIconBeast0000" x="0" y="0" width="139" height="566" frameX="-1" frameY="0" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0001" x="0" y="0" width="139" height="566" frameX="-1" frameY="0" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0002" x="139" y="0" width="139" height="543" frameX="0" frameY="-12" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0003" x="139" y="0" width="139" height="543" frameX="0" frameY="-12" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0004" x="278" y="0" width="135" height="526" frameX="0" frameY="-22" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0005" x="278" y="0" width="135" height="526" frameX="0" frameY="-22" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0006" x="413" y="0" width="132" height="564" frameX="-4" frameY="0" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeast0007" x="413" y="0" width="132" height="564" frameX="-4" frameY="0" frameWidth="140" frameHeight="566"/>
+	<SubTexture name="JimmyIconBeastLose0000" x="545" y="0" width="185" height="398" frameX="0" frameY="-86" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0001" x="545" y="0" width="185" height="398" frameX="0" frameY="-86" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0002" x="730" y="0" width="143" height="555" frameX="-21" frameY="-7" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0003" x="730" y="0" width="143" height="555" frameX="-21" frameY="-7" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0004" x="873" y="0" width="171" height="374" frameX="-7" frameY="-98" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0005" x="873" y="0" width="171" height="374" frameX="-7" frameY="-98" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0006" x="1044" y="0" width="162" height="515" frameX="-11" frameY="-27" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0007" x="1044" y="0" width="162" height="515" frameX="-11" frameY="-27" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0008" x="1206" y="0" width="164" height="535" frameX="-32" frameY="0" frameWidth="196" frameHeight="562"/>
+	<SubTexture name="JimmyIconBeastLose0009" x="1206" y="0" width="164" height="535" frameX="-32" frameY="0" frameWidth="196" frameHeight="562"/>
+</TextureAtlas>

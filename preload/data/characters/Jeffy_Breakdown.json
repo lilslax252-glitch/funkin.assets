@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Breakdown",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Breakdown",
+  "scale": 1.0,
+  "healthIcon": {
+    "id": "icon-Jeffy_Breakdown"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        260,
+        295
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        -60,
+        -840
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        -35,
+        880
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right",
+      "offsets": [
+        -440,
+        15
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_splashesPhase7.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="FinalBang0000" x="0" y="0" width="153" height="106" frameX="-63" frameY="-82" frameWidth="281" frameHeight="278"/>
+	<SubTexture name="FinalBang0001" x="153" y="0" width="281" height="278"/>
+	<SubTexture name="FinalBang0002" x="434" y="0" width="260" height="252" frameX="-8" frameY="-18" frameWidth="281" frameHeight="278"/>
+	<SubTexture name="FinalBang0003" x="694" y="0" width="231" height="222" frameX="-22" frameY="-35" frameWidth="281" frameHeight="278"/>
+	<SubTexture name="FinalBang0004" x="0" y="278" width="194" height="183" frameX="-40" frameY="-55" frameWidth="281" frameHeight="278"/>
+	<SubTexture name="FinalHoldThing0000" x="194" y="278" width="108" height="64" frameX="-5" frameY="-4" frameWidth="119" frameHeight="71"/>
+	<SubTexture name="FinalHoldThing0001" x="302" y="278" width="119" height="71"/>
+	<SubTexture name="FinalHoldThing0002" x="421" y="278" width="110" height="66" frameX="-4" frameY="-3" frameWidth="119" frameHeight="71"/>
+	<SubTexture name="FinalNoteSplash0000" x="531" y="278" width="175" height="174" frameX="-54" frameY="-50" frameWidth="282" frameHeight="278"/>
+	<SubTexture name="FinalNoteSplash0001" x="0" y="461" width="282" height="278"/>
+	<SubTexture name="FinalNoteSplash0002" x="282" y="461" width="260" height="251" frameX="-9" frameY="-18" frameWidth="282" frameHeight="278"/>
+	<SubTexture name="FinalNoteSplash0003" x="542" y="461" width="231" height="221" frameX="-22" frameY="-35" frameWidth="282" frameHeight="278"/>
+	<SubTexture name="FinalNoteSplash0004" x="773" y="461" width="193" height="184" frameX="-41" frameY="-54" frameWidth="282" frameHeight="278"/>
+</TextureAtlas>

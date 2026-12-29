@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Piano.Kick",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Piano_Kick",
+  "scale": 0.72,
+  "healthIcon": {
+    "id": "icon-Jeffy_Piano"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "Kick",
+      "prefix": "Kick",
+      "offsets": [
+        55,
+        142
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

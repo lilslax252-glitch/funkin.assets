@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="menu-buttons.png">
+	<!-- Created using the Spritesheet and XML generator -->
+	<!-- https://uncertainprod.github.io/FNF-Spritesheet-XML-generator-Web -->
+	<SubTexture name="options10000" x="364" y="106" width="327" height="103" frameX="2" frameY="2" frameWidth="323" frameHeight="99"/>
+	<SubTexture name="credits10000" x="0" y="319" width="288" height="100" frameX="2" frameY="2" frameWidth="284" frameHeight="96"/>
+	<SubTexture name="gallery10000" x="0" y="213" width="333" height="106" frameX="2" frameY="2" frameWidth="329" frameHeight="102"/>
+	<SubTexture name="computer10000" x="0" y="0" width="364" height="107" frameX="2" frameY="2" frameWidth="360" frameHeight="103"/>
+	<SubTexture name="start10000" x="0" y="419" width="237" height="101" frameX="2" frameY="2" frameWidth="233" frameHeight="97"/>
+	<SubTexture name="options00000" x="364" y="209" width="327" height="103" frameX="2" frameY="2" frameWidth="323" frameHeight="99"/>
+	<SubTexture name="credits00000" x="288" y="319" width="288" height="100" frameX="2" frameY="2" frameWidth="284" frameHeight="96"/>
+	<SubTexture name="gallery00000" x="364" y="0" width="333" height="106" frameX="2" frameY="2" frameWidth="329" frameHeight="102"/>
+	<SubTexture name="computer00000" x="0" y="107" width="364" height="106" frameX="2" frameY="2" frameWidth="360" frameHeight="102"/>
+	<SubTexture name="start00000" x="237" y="419" width="236" height="101" frameX="2" frameY="2" frameWidth="232" frameHeight="97"/>
+</TextureAtlas>

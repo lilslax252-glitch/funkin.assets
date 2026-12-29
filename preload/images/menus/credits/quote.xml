@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="quote.png">
+  <SubTexture name="BetaSheep0000" x="0" y="0" width="476" height="734" />
+  <SubTexture name="KaneSucks0000" x="476" y="0" width="476" height="734" />
+  <SubTexture name="BryceIsBryce0000" x="952" y="0" width="476" height="734" />
+  <SubTexture name="InfoRabbit0000" x="0" y="734" width="476" height="734" />
+  <SubTexture name="Zoraah0000" x="476" y="734" width="476" height="734" />
+  <SubTexture name="IHaveWromz70000" x="952" y="734" width="476" height="734" />
+</TextureAtlas>

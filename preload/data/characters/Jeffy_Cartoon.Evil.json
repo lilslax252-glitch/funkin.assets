@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Cartoon.Evil",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Cartoon_Evil",
+  "scale": 1.22,
+  "healthIcon": {
+    "id": "icon-Jeffy_Cartoon_Evil"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "Symbol 23 instance",
+      "offsets": [
+        253,
+        26
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Symbol 9 instance",
+      "offsets": [
+        26,
+        -69
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Symbol 31 instance",
+      "offsets": [
+        -69,
+        235
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Symbol 16 instance",
+      "offsets": [
+        -25,
+        -58
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "scare",
+      "prefix": "Symbol 44 instance",
+      "offsets": [
+        -10,
+        -50
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "Laugh",
+      "prefix": "Symbol 39 instance 1",
+      "offsets": [
+        102,
+        273
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "Snap",
+      "prefix": "Symbol 35 instance 1",
+      "offsets": [
+        -32,
+        -48
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceLeft",
+      "prefix": "danceLeft instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceRight",
+      "prefix": "danceRight instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

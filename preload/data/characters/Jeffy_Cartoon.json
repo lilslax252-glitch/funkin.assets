@@ -1,0 +1,63 @@
+{
+  "version": "1.0.0",
+  "name": "Jeffy_Cartoon",
+  "renderType": "sparrow",
+  "assetPath": "characters/Jeffy_Cartoon",
+  "scale": 0.76,
+  "healthIcon": {
+    "id": "icon-Jeffy_Cartoon"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        10,
+        129
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Right",
+      "offsets": [
+        108,
+        -13
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Left",
+      "offsets": [
+        114,
+        -46
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        -3,
+        -28
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Rose_Cartoon_Bop.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Bop instance 10000" x="0" y="0" width="361" height="1076" frameX="0" frameY="-8" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="Bop instance 10001" x="0" y="0" width="361" height="1076" frameX="0" frameY="-8" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="Bop instance 10002" x="361" y="0" width="361" height="1082" frameX="0" frameY="-2" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="Bop instance 10003" x="361" y="0" width="361" height="1082" frameX="0" frameY="-2" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="Bop instance 10004" x="722" y="0" width="361" height="1084"/>
+	<SubTexture name="Bop instance 10005" x="722" y="0" width="361" height="1084"/>
+	<SubTexture name="Bop instance 10006" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10007" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10008" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10009" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10010" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10011" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10012" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="Bop instance 10013" x="722" y="1084" width="361" height="1082" frameX="0" frameY="-2" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="Bop instance 10014" x="722" y="1084" width="361" height="1082" frameX="0" frameY="-2" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10000" x="1083" y="0" width="361" height="1077" frameX="0" frameY="-7" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10001" x="1083" y="0" width="361" height="1077" frameX="0" frameY="-7" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10002" x="1444" y="0" width="361" height="1083" frameX="0" frameY="-1" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10003" x="1444" y="0" width="361" height="1083" frameX="0" frameY="-1" frameWidth="361" frameHeight="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10004" x="1805" y="0" width="361" height="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10005" x="1805" y="0" width="361" height="1084"/>
+	<SubTexture name="BopLookingOtherWay instance 10006" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10007" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10008" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10009" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10010" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10011" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10012" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10013" x="2169" y="1084" width="362" height="1082" frameX="0" frameY="-1" frameWidth="362" frameHeight="1083"/>
+	<SubTexture name="BopLookingOtherWay instance 10014" x="2169" y="1084" width="362" height="1082" frameX="0" frameY="-1" frameWidth="362" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10000" x="2166" y="0" width="361" height="1076" frameX="0" frameY="-7" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10001" x="2166" y="0" width="361" height="1076" frameX="0" frameY="-7" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10002" x="2527" y="0" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10003" x="2527" y="0" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10004" x="0" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10005" x="0" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10006" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10007" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10008" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10009" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10010" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10011" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10012" x="361" y="1084" width="361" height="1083"/>
+	<SubTexture name="SwapL instance 10013" x="722" y="1084" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapL instance 10014" x="722" y="1084" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10000" x="1083" y="1084" width="362" height="1076" frameX="0" frameY="-7" frameWidth="362" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10001" x="1083" y="1084" width="362" height="1076" frameX="0" frameY="-7" frameWidth="362" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10002" x="2527" y="0" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10003" x="2527" y="0" width="361" height="1082" frameX="0" frameY="-1" frameWidth="361" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10004" x="1445" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10005" x="1445" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10006" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10007" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10008" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10009" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10010" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10011" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10012" x="1807" y="1084" width="362" height="1083"/>
+	<SubTexture name="SwapR instance 10013" x="2169" y="1084" width="362" height="1082" frameX="0" frameY="-1" frameWidth="362" frameHeight="1083"/>
+	<SubTexture name="SwapR instance 10014" x="2169" y="1084" width="362" height="1082" frameX="0" frameY="-1" frameWidth="362" frameHeight="1083"/>
+</TextureAtlas>

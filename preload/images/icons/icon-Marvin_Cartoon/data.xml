@@ -1,0 +1,7 @@
+<!DOCTYPE codename-engine-icon>
+<icon facing="right" antialiasing="true" scale="1">
+	<anim name="neutral" anim="neutral" fps="0"/>
+	<anim name="losing" anim="losing" fps="0"/>
+	<step percent="0" name="losing"/>
+	<step percent="20" name="neutral"/>
+</icon>

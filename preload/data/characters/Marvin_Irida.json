@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Irida",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Irida",
+  "scale": 1.0,
+  "healthIcon": {
+    "id": "icon-Marvin_Irida"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "MarvinIdle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": true,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "MarvinLeft",
+      "offsets": [
+        178,
+        -17
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "MarvinDown",
+      "offsets": [
+        1,
+        -26
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "MarvinUp",
+      "offsets": [
+        20,
+        119
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "MarvinRight",
+      "offsets": [
+        4,
+        1
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "LeftMiss",
+      "offsets": [
+        178,
+        -5
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "DownMiss",
+      "offsets": [
+        -22,
+        -76
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "UpMiss",
+      "offsets": [
+        14,
+        118
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "RightMiss",
+      "offsets": [
+        -3,
+        29
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="P7_Ledge.png">
+	<SubTexture name="Ledge00" x="0" y="0" width="2012" height="1086"/>
+	<SubTexture name="Ledge01" x="0" y="1086" width="2012" height="1086"/>
+	<SubTexture name="Ledge02" x="0" y="2172" width="2012" height="1086"/>
+</TextureAtlas>

@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Rose_Cartoon",
+  "renderType": "sparrow",
+  "assetPath": "characters/Rose_Cartoon_Bop",
+  "scale": 0.82,
+  "healthIcon": {
+    "id": "Rose_Cartoon"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "BopLookingOtherWay instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceLeft",
+      "prefix": "BopLookingOtherWay instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceRight",
+      "prefix": "BopLookingOtherWay instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceLeft-lookLEFT",
+      "prefix": "Bop instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceRight-lookLEFT",
+      "prefix": "Bop instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceLeft-lookRIGHT",
+      "prefix": "BopLookingOtherWay instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceRight-lookRIGHT",
+      "prefix": "BopLookingOtherWay instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "lookRIGHT",
+      "prefix": "SwapR instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "lookLEFT",
+      "prefix": "SwapL instance 1",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

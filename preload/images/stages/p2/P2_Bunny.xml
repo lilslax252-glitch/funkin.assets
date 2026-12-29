@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="P2_Bunny.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="BoppinLeft instance 10000" x="0" y="0" width="278" height="528" frameX="0" frameY="-5" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10001" x="0" y="0" width="278" height="528" frameX="0" frameY="-5" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10002" x="278" y="0" width="276" height="532" frameX="-1" frameY="-1" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10003" x="278" y="0" width="276" height="532" frameX="-1" frameY="-1" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10004" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10005" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10006" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10007" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10008" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10009" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10010" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinLeft instance 10011" x="554" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="278" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10000" x="831" y="0" width="281" height="528" frameX="0" frameY="-5" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10001" x="831" y="0" width="281" height="528" frameX="0" frameY="-5" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10002" x="1112" y="0" width="278" height="532" frameX="-1" frameY="-1" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10003" x="1112" y="0" width="278" height="532" frameX="-1" frameY="-1" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10004" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10005" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10006" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10007" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10008" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10009" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10010" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="BoppinRight instance 10011" x="1390" y="0" width="277" height="533" frameX="-1" frameY="0" frameWidth="281" frameHeight="533"/>
+	<SubTexture name="Turn instance 10000" x="1667" y="0" width="289" height="486" frameX="0" frameY="-62" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10001" x="1667" y="0" width="289" height="486" frameX="0" frameY="-62" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10002" x="0" y="533" width="281" height="481" frameX="-8" frameY="-65" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10003" x="0" y="533" width="281" height="481" frameX="-8" frameY="-65" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10004" x="281" y="533" width="260" height="467" frameX="-41" frameY="-67" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10005" x="281" y="533" width="260" height="467" frameX="-41" frameY="-67" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10006" x="541" y="533" width="243" height="486" frameX="-66" frameY="-52" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10007" x="541" y="533" width="243" height="486" frameX="-66" frameY="-52" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10008" x="784" y="533" width="265" height="527" frameX="-64" frameY="-2" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10009" x="784" y="533" width="265" height="527" frameX="-64" frameY="-2" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10010" x="1049" y="533" width="277" height="531" frameX="-61" frameY="-1" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10011" x="1049" y="533" width="277" height="531" frameX="-61" frameY="-1" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10012" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10013" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10014" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10015" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10016" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10017" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10018" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10019" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10020" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10021" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10022" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Turn instance 10023" x="1326" y="533" width="277" height="533" frameX="-63" frameY="0" frameWidth="340" frameHeight="548"/>
+	<SubTexture name="Walk instance 10000" x="1603" y="533" width="287" height="486" frameX="-7" frameY="-2" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10001" x="1603" y="533" width="287" height="486" frameX="-7" frameY="-2" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10002" x="0" y="1066" width="286" height="487" frameX="-8" frameY="-3" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10003" x="0" y="1066" width="286" height="487" frameX="-8" frameY="-3" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10004" x="286" y="1066" width="291" height="485" frameX="-3" frameY="-5" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10005" x="286" y="1066" width="291" height="485" frameX="-3" frameY="-5" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10006" x="577" y="1066" width="295" height="483" frameX="0" frameY="-4" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10007" x="577" y="1066" width="295" height="483" frameX="0" frameY="-4" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10008" x="872" y="1066" width="295" height="483" frameX="0" frameY="-2" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10009" x="872" y="1066" width="295" height="483" frameX="0" frameY="-2" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10010" x="1167" y="1066" width="292" height="484" frameX="-3" frameY="-1" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10011" x="1167" y="1066" width="292" height="484" frameX="-3" frameY="-1" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10012" x="1459" y="1066" width="288" height="485" frameX="-6" frameY="0" frameWidth="295" frameHeight="490"/>
+	<SubTexture name="Walk instance 10013" x="1459" y="1066" width="288" height="485" frameX="-6" frameY="0" frameWidth="295" frameHeight="490"/>
+</TextureAtlas>

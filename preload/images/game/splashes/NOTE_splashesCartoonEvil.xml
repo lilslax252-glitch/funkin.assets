@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_splashesEvil.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EvilBang0000" x="0" y="0" width="136" height="59" frameX="-24" frameY="-64" frameWidth="183" frameHeight="184"/>
+	<SubTexture name="EvilBang0001" x="136" y="0" width="128" height="128" frameX="-27" frameY="-28" frameWidth="183" frameHeight="184"/>
+	<SubTexture name="EvilBang0002" x="264" y="0" width="178" height="178" frameX="-2" frameY="-3" frameWidth="183" frameHeight="184"/>
+	<SubTexture name="EvilBang0003" x="442" y="0" width="182" height="182" frameX="0" frameY="-1" frameWidth="183" frameHeight="184"/>
+	<SubTexture name="EvilBang0004" x="624" y="0" width="183" height="184"/>
+	<SubTexture name="EvilHoldThing0000" x="807" y="0" width="75" height="34" frameX="-3" frameY="-1" frameWidth="81" frameHeight="36"/>
+	<SubTexture name="EvilHoldThing0001" x="0" y="184" width="81" height="36"/>
+	<SubTexture name="EvilHoldThing0002" x="81" y="184" width="79" height="35" frameX="-1" frameY="0" frameWidth="81" frameHeight="36"/>
+	<SubTexture name="EvilNoteSplash0000" x="160" y="184" width="90" height="90" frameX="-47" frameY="-47" frameWidth="184" frameHeight="184"/>
+	<SubTexture name="EvilNoteSplash0001" x="250" y="184" width="128" height="128" frameX="-28" frameY="-28" frameWidth="184" frameHeight="184"/>
+	<SubTexture name="EvilNoteSplash0002" x="378" y="184" width="178" height="178" frameX="-3" frameY="-3" frameWidth="184" frameHeight="184"/>
+	<SubTexture name="EvilNoteSplash0003" x="556" y="184" width="182" height="182" frameX="-1" frameY="-1" frameWidth="184" frameHeight="184"/>
+	<SubTexture name="EvilNoteSplash0004" x="738" y="184" width="184" height="184"/>
+</TextureAtlas>

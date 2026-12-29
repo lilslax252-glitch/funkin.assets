@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Puppet.Void",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Puppet_Void",
+  "scale": 1.05,
+  "healthIcon": {
+    "id": "icon-Marvin_Puppet"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "Left",
+      "offsets": [
+        70,
+        -35
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "Down",
+      "offsets": [
+        5,
+        -40
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        -10,
+        45
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "Right ",
+      "offsets": [
+        -15,
+        -35
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "Miss Left",
+      "offsets": [
+        70,
+        -35
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "Miss Down",
+      "offsets": [
+        5,
+        -40
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "Miss Up",
+      "offsets": [
+        -10,
+        45
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "Miss Right",
+      "offsets": [
+        -15,
+        -35
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

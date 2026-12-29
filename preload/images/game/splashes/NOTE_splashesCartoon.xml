@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="NOTE_splashesCartoon.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Splash Cartoon0000" x="0" y="0" width="94" height="94" frameX="-48" frameY="-48" frameWidth="190" frameHeight="191"/>
+	<SubTexture name="Splash Cartoon0001" x="635" y="0" width="180" height="180" frameX="-5" frameY="-5" frameWidth="190" frameHeight="190"/>
+	<SubTexture name="Splash Cartoon0002" x="94" y="0" width="190" height="190" frameX="0" frameY="0" frameWidth="190" frameHeight="191"/>
+	<SubTexture name="Splash Cartoon0003" x="284" y="0" width="190" height="189" frameX="0" frameY="-1" frameWidth="190" frameHeight="191"/>
+	<SubTexture name="Splash Cartoon0004" x="379" y="190" width="190" height="190"/>
+	<SubTexture name="ToonBang0000" x="474" y="0" width="161" height="97" frameX="-14" frameY="-46" frameWidth="190" frameHeight="190"/>
+	<SubTexture name="ToonBang0001" x="635" y="0" width="180" height="180" frameX="-5" frameY="-5" frameWidth="190" frameHeight="190"/>
+	<SubTexture name="ToonBang0002" x="0" y="190" width="190" height="190"/>
+	<SubTexture name="ToonBang0003" x="190" y="190" width="189" height="189" frameX="0" frameY="0" frameWidth="190" frameHeight="190"/>
+	<SubTexture name="ToonBang0004" x="379" y="190" width="190" height="190"/>
+	<SubTexture name="ToonHoldThing0000" x="569" y="190" width="71" height="39" frameX="-5" frameY="-2" frameWidth="81" frameHeight="43"/>
+	<SubTexture name="ToonHoldThing0001" x="640" y="190" width="81" height="43"/>
+	<SubTexture name="ToonHoldThing0002" x="721" y="190" width="77" height="41" frameX="-2" frameY="-1" frameWidth="81" frameHeight="43"/>
+</TextureAtlas>

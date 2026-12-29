@@ -1,0 +1,23 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Piano.Kicked",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Piano_Kicked",
+  "scale": 0.72,
+  "healthIcon": {
+    "id": "icon-Marvin_Piano"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "Kicked",
+      "prefix": "Kicked",
+      "offsets": [
+        3,
+        55
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

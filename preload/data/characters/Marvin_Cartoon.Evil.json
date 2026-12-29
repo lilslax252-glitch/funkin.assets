@@ -1,0 +1,123 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Cartoon.Evil",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Cartoon_Evil",
+  "scale": 1.26,
+  "healthIcon": {
+    "id": "icon-Marvin_Cartoon_Evil"
+  },
+  "flipX": true,
+  "animations": [
+    {
+      "name": "singLEFT",
+      "prefix": "LeftMarvy",
+      "offsets": [
+        161,
+        -2
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "DownMarvy",
+      "offsets": [
+        28,
+        -91
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "UpMarvy",
+      "offsets": [
+        -37,
+        231
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "RightMarvy",
+      "offsets": [
+        -8,
+        4
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "LeftMiss",
+      "offsets": [
+        166,
+        54
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "DownMiss",
+      "offsets": [
+        61,
+        -72
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "MissUp",
+      "offsets": [
+        -36,
+        232
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "RightMiss",
+      "offsets": [
+        -12,
+        27
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceLeft",
+      "prefix": "IdleMarvy",
+      "offsets": [
+        1,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "danceRight",
+      "prefix": "Idledowner",
+      "offsets": [
+        1,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "Run",
+      "prefix": "Symbol 80",
+      "offsets": [
+        -1,
+        -27
+      ],
+      "looped": true,
+      "fps": 24
+    }
+  ]
+}

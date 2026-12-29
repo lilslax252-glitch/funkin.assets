@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "name": "Marvin_Cartoon",
+  "renderType": "sparrow",
+  "assetPath": "characters/Marvin_Cartoon",
+  "scale": 0.76,
+  "healthIcon": {
+    "id": "icon-Marvin_Cartoon"
+  },
+  "flipX": false,
+  "animations": [
+    {
+      "name": "idle",
+      "prefix": "Idle",
+      "offsets": [
+        0,
+        0
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUP",
+      "prefix": "Up",
+      "offsets": [
+        15,
+        44
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFT",
+      "prefix": "SingRight",
+      "offsets": [
+        124,
+        8
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHT",
+      "prefix": "SingLeft",
+      "offsets": [
+        46,
+        -2
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWN",
+      "prefix": "SingDown",
+      "offsets": [
+        185,
+        -11
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singLEFTmiss",
+      "prefix": "RightMiss instance ",
+      "offsets": [
+        124,
+        8
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singDOWNmiss",
+      "prefix": "DownMiss instance ",
+      "offsets": [
+        185,
+        -11
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singUPmiss",
+      "prefix": "MissUp instance ",
+      "offsets": [
+        15,
+        44
+      ],
+      "looped": false,
+      "fps": 24
+    },
+    {
+      "name": "singRIGHTmiss",
+      "prefix": "LeftMiss instance ",
+      "offsets": [
+        46,
+        -2
+      ],
+      "looped": false,
+      "fps": 24
+    }
+  ]
+}

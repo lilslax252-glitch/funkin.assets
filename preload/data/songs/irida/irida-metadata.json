@@ -1,0 +1,42 @@
+{
+  "version": "2.2.2",
+  "songName": "Irida",
+  "artist": "Irida Team",
+  "charter": "Irida Team",
+  "playData": {
+    "difficulties": [
+      "normal"
+    ],
+    "characters": {
+      "player": "Marvin_Puppet",
+      "girlfriend": "Rose_Cartoon",
+      "opponent": "Jeffy_Puppet"
+    },
+    "stage": "iridaNew",
+    "noteStyle": "funkin",
+    "ratings": {
+      "normal": 5
+    },
+    "album": "volume1",
+    "previewStart": 0,
+    "previewEnd": 15000
+  },
+  "songVariations": [],
+  "generatedBy": "Codename-to-VSlice Converter",
+  "timeFormat": "ms",
+  "timeChanges": [
+    {
+      "t": 0,
+      "b": 0,
+      "bpm": 124,
+      "n": 4,
+      "d": 4,
+      "bt": [
+        4,
+        4,
+        4,
+        4
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Marvin_Cartoon.png">
+	<SubTexture name="SingDown0000" x="6792" y="2174" width="678" height="910" frameX="0" frameY="-101" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0001" x="6792" y="2174" width="678" height="910" frameX="0" frameY="-101" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0002" x="6144" y="2174" width="646" height="947" frameX="-17" frameY="-65" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0003" x="6144" y="2174" width="646" height="947" frameX="-17" frameY="-65" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0004" x="5495" y="2174" width="647" height="956" frameX="-18" frameY="-57" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0005" x="5495" y="2174" width="647" height="956" frameX="-18" frameY="-57" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0006" x="4844" y="2174" width="649" height="956" frameX="-18" frameY="-57" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="SingDown0007" x="4844" y="2174" width="649" height="956" frameX="-18" frameY="-57" frameWidth="685" frameHeight="1013"/>
+	<SubTexture name="Idle0000" x="1189" y="2174" width="552" height="971" frameX="-40" frameY="-21" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0001" x="1189" y="2174" width="552" height="971" frameX="-40" frameY="-21" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0002" x="1189" y="2174" width="552" height="971" frameX="-40" frameY="-21" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0003" x="1743" y="2174" width="536" height="971" frameX="-54" frameY="-21" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0004" x="1743" y="2174" width="536" height="971" frameX="-54" frameY="-21" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0005" x="6966" y="1130" width="530" height="982" frameX="-58" frameY="-10" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0006" x="6966" y="1130" width="530" height="982" frameX="-58" frameY="-10" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0007" x="6429" y="1130" width="535" height="988" frameX="-53" frameY="-4" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0008" x="6429" y="1130" width="535" height="988" frameX="-53" frameY="-4" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0009" x="5338" y="1130" width="539" height="991" frameX="-49" frameY="-1" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0010" x="5338" y="1130" width="539" height="991" frameX="-49" frameY="-1" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0011" x="4793" y="1130" width="543" height="991" frameX="-45" frameY="-1" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0012" x="4793" y="1130" width="543" height="991" frameX="-45" frameY="-1" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="Idle0013" x="5879" y="1130" width="548" height="990" frameX="-42" frameY="-2" frameWidth="592" frameHeight="992"/>
+	<SubTexture name="SingLeft0000" x="4531" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0001" x="4531" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0002" x="5312" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0003" x="5312" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0004" x="6093" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0005" x="6093" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0006" x="6874" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingLeft0007" x="6874" y="0" width="779" height="1042" frameX="-1" frameY="-1" frameWidth="782" frameHeight="1044"/>
+	<SubTexture name="SingRight0000" x="2281" y="2174" width="618" height="967" frameX="-15" frameY="-31" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0001" x="2281" y="2174" width="618" height="967" frameX="-15" frameY="-31" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0002" x="592" y="2174" width="595" height="979" frameX="-19" frameY="-20" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0003" x="592" y="2174" width="595" height="979" frameX="-19" frameY="-20" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0004" x="7498" y="1130" width="591" height="980" frameX="-19" frameY="-19" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0005" x="7498" y="1130" width="591" height="980" frameX="-19" frameY="-19" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0006" x="0" y="2174" width="590" height="980" frameX="-19" frameY="-19" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="SingRight0007" x="0" y="2174" width="590" height="980" frameX="-19" frameY="-19" frameWidth="643" frameHeight="999"/>
+	<SubTexture name="Up0000" x="576" y="0" width="567" height="1112" frameX="-22" frameY="-1" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0001" x="576" y="0" width="567" height="1112" frameX="-22" frameY="-1" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0002" x="2261" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0003" x="2261" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0004" x="2830" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0005" x="2830" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0006" x="3399" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="Up0007" x="3399" y="0" width="567" height="1108" frameX="-22" frameY="-5" frameWidth="590" frameHeight="1114"/>
+	<SubTexture name="DownMiss instance 10000" x="7472" y="2174" width="678" height="910" frameX="-11" frameY="-50" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10001" x="2901" y="2174" width="643" height="960" frameX="-29" frameY="-1" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10002" x="2901" y="2174" width="643" height="960" frameX="-29" frameY="-1" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10003" x="3546" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10004" x="3546" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10005" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10006" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10007" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10008" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10009" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10010" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10011" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10012" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10013" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10014" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10015" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10016" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10017" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10018" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10019" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10020" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10021" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10022" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10023" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10024" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10025" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10026" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10027" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10028" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="DownMiss instance 10029" x="4195" y="2174" width="647" height="957" frameX="-27" frameY="-3" frameWidth="698" frameHeight="1056"/>
+	<SubTexture name="LeftMiss instance 10000" x="2291" y="1130" width="724" height="1031" frameX="0" frameY="-12" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10001" x="1530" y="1130" width="759" height="1042" frameX="-14" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10002" x="1530" y="1130" width="759" height="1042" frameX="-14" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10003" x="0" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10004" x="0" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10005" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10006" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10007" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10008" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10009" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10010" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10011" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10012" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10013" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10014" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10015" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10016" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10017" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10018" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10019" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10020" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10021" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10022" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10023" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10024" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10025" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10026" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10027" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10028" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="LeftMiss instance 10029" x="765" y="1130" width="763" height="1042" frameX="-10" frameY="-2" frameWidth="781" frameHeight="1058"/>
+	<SubTexture name="MissUp instance 10000" x="0" y="0" width="574" height="1128" frameX="0" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10001" x="3968" y="0" width="561" height="1108" frameX="-23" frameY="-5" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10002" x="3968" y="0" width="561" height="1108" frameX="-23" frameY="-5" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10003" x="1145" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10004" x="1145" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10005" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10006" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10007" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10008" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10009" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10010" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10011" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10012" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10013" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10014" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10015" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10016" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10017" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10018" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10019" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10020" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10021" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10022" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10023" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10024" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10025" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10026" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10027" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10028" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="MissUp instance 10029" x="1703" y="0" width="556" height="1112" frameX="-25" frameY="-1" frameWidth="584" frameHeight="1129"/>
+	<SubTexture name="RightMiss instance 10000" x="2281" y="2174" width="618" height="967" frameX="-22" frameY="-48" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10001" x="4203" y="1130" width="588" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10002" x="4203" y="1130" width="588" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10003" x="3017" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10004" x="3017" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10005" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10006" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10007" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10008" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10009" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10010" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10011" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10012" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10013" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10014" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10015" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10016" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10017" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10018" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10019" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10020" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10021" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10022" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10023" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10024" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10025" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10026" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10027" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10028" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+	<SubTexture name="RightMiss instance 10029" x="3610" y="1130" width="591" height="1018" frameX="-21" frameY="0" frameWidth="718" frameHeight="1075"/>
+</TextureAtlas>

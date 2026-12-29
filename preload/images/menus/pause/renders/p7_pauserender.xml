@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="p7_pauserender.png">
+	<!-- Created with Adobe Animate version 22.0.2.168 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="JimmyPauseArt instance 10000" x="0" y="0" width="542" height="872" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+	<SubTexture name="JimmyPauseArt instance 10001" x="0" y="0" width="542" height="872" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+	<SubTexture name="JimmyPauseArt instance 10002" x="541" y="0" width="540" height="864" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+	<SubTexture name="JimmyPauseArt instance 10003" x="541" y="0" width="540" height="864" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+	<SubTexture name="JimmyPauseArt instance 10004" x="1081" y="0" width="545" height="866" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+	<SubTexture name="JimmyPauseArt instance 10005" x="1081" y="0" width="545" height="866" frameX="0" frameY="0" frameWidth="545" frameHeight="872"/>
+</TextureAtlas>
