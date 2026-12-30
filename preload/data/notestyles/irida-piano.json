@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "name": "irida-piano",
+  "author": "Irida",
+  "fallback": "funkin",
+  "assets": {
+    "note": {
+      "assetPath": "game/notes/NOTE_assetsPiano"
+    },
+    "noteSplash": {
+      "assetPath": "game/splashes/NOTE_splashesPiano"
+    }
+  }
+}

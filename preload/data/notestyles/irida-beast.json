@@ -1,0 +1,14 @@
+{
+  "version": "1.1.0",
+  "name": "irida-beast",
+  "author": "Irida",
+  "fallback": "funkin",
+  "assets": {
+    "note": {
+      "assetPath": "game/notes/NOTE_assetsBeast"
+    },
+    "noteSplash": {
+      "assetPath": "game/splashes/NOTE_splashesPhase7"
+    }
+  }
+}

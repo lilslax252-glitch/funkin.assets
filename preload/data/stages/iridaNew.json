@@ -1,6 +1,6 @@
 {
   "version": "1.0.0",
-  "name": "Irida",
+  "name": "IRIDA V4",
   "cameraZoom": 0.9,
   "props": [
     {
@@ -10,10 +10,16 @@
         -760,
         -1380
       ],
+      "zIndex": 10,
       "scroll": [
         0.35,
         0.35
-      ]
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0
     },
     {
       "name": "p1_Background",
@@ -22,10 +28,16 @@
         -980,
         -1180
       ],
+      "zIndex": 12,
       "scroll": [
         0.75,
         0.75
-      ]
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0
     },
     {
       "name": "p1_Thorns",
@@ -34,10 +46,16 @@
         -880,
         -1180
       ],
+      "zIndex": 14,
       "scroll": [
         0.78,
         0.78
-      ]
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0
     },
     {
       "name": "p1_Platform",
@@ -46,37 +64,442 @@
         -890,
         -1180
       ],
+      "zIndex": 16,
       "scroll": [
         1.0,
         1.0
-      ]
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0
+    },
+    {
+      "name": "p1_Platform_Plushie",
+      "assetPath": "stages/p1/P1_Platform_Plushie",
+      "position": [
+        -890,
+        -1180
+      ],
+      "zIndex": 18,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 1.0
+    },
+    {
+      "name": "p2_Background",
+      "assetPath": "stages/p2/P2_Background",
+      "position": [
+        -950,
+        -1150
+      ],
+      "zIndex": 20,
+      "scroll": [
+        0.75,
+        0.75
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_SpiralGlowCore",
+      "assetPath": "stages/p2/P2_SpiralGlowCore",
+      "position": [
+        -650,
+        -950
+      ],
+      "zIndex": 22,
+      "scroll": [
+        0.6,
+        0.6
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_SpiralGlowLine",
+      "assetPath": "stages/p2/P2_SpiralGlowLine",
+      "position": [
+        -650,
+        -950
+      ],
+      "zIndex": 24,
+      "scroll": [
+        0.65,
+        0.65
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_Thorns",
+      "assetPath": "stages/p2/P2_Thorns",
+      "position": [
+        -900,
+        -1100
+      ],
+      "zIndex": 26,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_Platform",
+      "assetPath": "stages/p2/P2_Platform",
+      "position": [
+        -900,
+        -1100
+      ],
+      "zIndex": 28,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_Crystal",
+      "assetPath": "stages/p2/P2_Crystal",
+      "position": [
+        -900,
+        -1100
+      ],
+      "zIndex": 30,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_Spotlight",
+      "assetPath": "stages/p2/P2_Spotlight",
+      "position": [
+        -900,
+        -1100
+      ],
+      "zIndex": 250,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p3_Background",
+      "assetPath": "stages/p3/P3_Background",
+      "position": [
+        -1100,
+        -1000
+      ],
+      "zIndex": 40,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p3_TV",
+      "assetPath": "stages/p3/P3_TV",
+      "position": [
+        -1100,
+        -1000
+      ],
+      "zIndex": 42,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p4_Sky",
+      "assetPath": "stages/p4/P4_Sky",
+      "position": [
+        -1100,
+        -1000
+      ],
+      "zIndex": 50,
+      "scroll": [
+        0.5,
+        0.5
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p4_Background",
+      "assetPath": "stages/p4/P4_Background",
+      "position": [
+        -1100,
+        -1000
+      ],
+      "zIndex": 52,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p4_TV",
+      "assetPath": "stages/p4/P4_TV",
+      "position": [
+        -1100,
+        -1000
+      ],
+      "zIndex": 54,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p5_Background",
+      "assetPath": "stages/p5/P5_Background",
+      "position": [
+        200,
+        -200
+      ],
+      "zIndex": 60,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p5_Vines",
+      "assetPath": "stages/p5/P5_Vines",
+      "position": [
+        200,
+        -200
+      ],
+      "zIndex": 62,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p5_CandleLedge",
+      "assetPath": "stages/p5/P5_CandleLedge",
+      "position": [
+        200,
+        -200
+      ],
+      "zIndex": 64,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p5_Piano",
+      "assetPath": "stages/p5/P5_Piano",
+      "position": [
+        200,
+        -200
+      ],
+      "zIndex": 260,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p7_Background",
+      "assetPath": "stages/p7/P7_Background",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 70,
+      "scroll": [
+        0.85,
+        0.85
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p7_Hills",
+      "assetPath": "stages/p7/P7_Hills",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 72,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p7_Ground",
+      "assetPath": "stages/p7/P7_Ground",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 74,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p7_Ledge",
+      "assetPath": "stages/p7/P7_Ledge",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 76,
+      "scroll": [
+        1.0,
+        1.0
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p7_Fog",
+      "assetPath": "stages/p7/P7_Fog",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 270,
+      "scroll": [
+        1.05,
+        1.05
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
     }
   ],
   "characters": {
     "bf": {
+      "zIndex": 200,
       "position": [
         1463,
         45
       ],
       "cameraOffsets": [
-        -100,
-        -100
+        -240,
+        -35
       ]
     },
     "dad": {
+      "zIndex": 200,
       "position": [
         363,
         -30
       ],
       "cameraOffsets": [
-        150,
-        -100
+        -95,
+        -80
       ]
     },
     "gf": {
+      "zIndex": 150,
       "position": [
-        800,
-        -100
+        265,
+        -555
       ],
       "cameraOffsets": [
         0,

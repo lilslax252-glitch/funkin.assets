@@ -1,0 +1,34 @@
+import funkin.modding.module.Module;
+import funkin.play.GameOverSubState;
+import funkin.graphics.FunkinSprite;
+import funkin.Paths;
+import flixel.FlxG;
+import flixel.tweens.FlxTween;
+import Std;
+
+class IridaGameOverModule extends Module {
+    var styled:Bool = false;
+    public function new() { super("IridaGameOverModule"); }
+    override function onSubStateOpenEnd(e) {
+        super.onSubStateOpenEnd(e);
+        styled = false;
+        if (Std.isOfType(e.targetState, GameOverSubState)) apply(cast e.targetState);
+    }
+    function apply(go:GameOverSubState):Void {
+        if (styled) return;
+        styled = true;
+        for (item in [
+            ["background", 0.0, 0.0, 1.0, true],
+            ["marvin", 0.52, 0.25, 0.7, false],
+            ["jeffy", 0.08, 0.15, 0.7, false],
+            ["light", 0.0, 0.0, 1.0, true]
+        ]) {
+            var sp = new FunkinSprite(FlxG.width * item[1], FlxG.height * item[2]).loadGraphic(Paths.image("menus/gameover/irida/" + item[0]));
+            if (item[4]) sp.setGraphicSize(FlxG.width, FlxG.height); else sp.scale.set(item[3], item[3]);
+            sp.updateHitbox(); sp.scrollFactor.set(); go.add(sp);
+        }
+        var r = new FunkinSprite(0, FlxG.height - 140).loadGraphic(Paths.image("menus/gameover/irida/retry"));
+        r.scale.set(0.75, 0.75); r.updateHitbox(); r.screenCenter(0x01); r.scrollFactor.set(); go.add(r);
+        FlxTween.tween(r, {alpha: 0.3}, 0.8, {type: 4});
+    }
+}

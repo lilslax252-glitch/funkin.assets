@@ -1,0 +1,66 @@
+import funkin.play.song.Song;
+import funkin.play.PlayState;
+import funkin.play.character.CharacterDataParser;
+import funkin.play.character.CharacterType;
+import funkin.play.cutscene.VideoCutscene;
+import funkin.Paths;
+import openfl.Assets;
+import StringTools;
+
+class IridaSong extends Song {
+    var done:Array<Int> = [];
+    public function new() { super("irida"); }
+    override function onCountdownStart(e) { super.onCountdownStart(e); e.cancel(); }
+    override function onSongRetry(e) { super.onSongRetry(e); done = []; setPhase("p1", 0.9); }
+
+    function vid(p:String):Void {
+        var f = Paths.file(p);
+        if (Assets.exists(f)) VideoCutscene.play(f);
+    }
+
+    function setPhase(pre:String, zoom:Float):Void {
+        var st = PlayState.instance;
+        if (st == null || st.currentStage == null) return;
+        st.defaultCamZoom = zoom;
+        for (k in st.currentStage.namedProps.keys()) {
+            var sp = st.currentStage.getNamedProp(k);
+            if (sp == null) continue;
+            if (StringTools.startsWith(k, pre + "_")) { sp.alpha = 1.0; sp.visible = true; }
+            else if (StringTools.startsWith(k, "p1_") || StringTools.startsWith(k, "p2_") || StringTools.startsWith(k, "p3_") || StringTools.startsWith(k, "p4_") || StringTools.startsWith(k, "p5_") || StringTools.startsWith(k, "p7_")) { sp.alpha = 0.0; sp.visible = false; }
+        }
+    }
+
+    function swap(t:CharacterType, id:String, x:Float, y:Float):Void {
+        var st = PlayState.instance;
+        if (st == null || st.currentStage == null) return;
+        var c = CharacterDataParser.fetchCharacter(id);
+        if (c != null) { st.currentStage.addCharacter(c, t); c.setPosition(x, y); }
+    }
+
+    override function onStepHit(e) {
+        super.onStepHit(e);
+        var s:Int = e.step;
+        if (done.contains(s)) return;
+        done.push(s);
+        switch (s) {
+            case 1: vid("videos/irida/intro.mp4");
+            case 194: setPhase("p2", 0.85); swap(CharacterType.BF, "Marvin_Irida.Void", 1025, -95);
+            case 196: swap(CharacterType.DAD, "Jeffy_Irida", -105, -285);
+            case 230: swap(CharacterType.BF, "Marvin_Irida", 1025, -95);
+            case 248: vid("videos/irida/p2-intro.mp4");
+            case 846: setPhase("p3", 0.85); swap(CharacterType.DAD, "Jeffy_Cartoon", -675, -455);
+            case 848: swap(CharacterType.BF, "Marvin_Cartoon", 625, -580);
+            case 1057: setPhase("p4", 0.85); swap(CharacterType.DAD, "Jeffy_Cartoon.Evil", -630, -520);
+            case 1058: swap(CharacterType.BF, "Marvin_Cartoon.Evil", 700, -455);
+            case 1180: vid("videos/irida/p5-intro.mp4");
+            case 1203: setPhase("p5", 0.78); swap(CharacterType.DAD, "Jeffy_Piano", 810, 470);
+            case 1205: swap(CharacterType.BF, "Marvin_Piano", 3280, 620);
+            case 1223: swap(CharacterType.DAD, "Jeffy_Piano.Kick", 810, 470);
+            case 1225: swap(CharacterType.BF, "Marvin_Piano.Kicked", 3280, 620);
+            case 1731: vid("videos/irida/lyrics.mp4");
+            case 1742: setPhase("p7", 0.72); swap(CharacterType.DAD, "Jeffy_Breakdown", 3160, 3060);
+            case 1744: swap(CharacterType.BF, "Marvin_Breakdown", 4424, 3500);
+            case 2360: vid("videos/irida/ending.mp4");
+        }
+    }
+}

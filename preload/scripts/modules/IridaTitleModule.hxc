@@ -1,0 +1,100 @@
+import funkin.modding.module.Module;
+import funkin.ui.title.TitleState;
+import funkin.graphics.FunkinSprite;
+import funkin.Paths;
+import flixel.FlxG;
+import flixel.group.FlxGroup;
+import flixel.tweens.FlxTween;
+import flixel.tweens.FlxEase;
+import Std;
+
+class IridaTitleModule extends Module {
+    var warningScreen:FunkinSprite;
+    var titleGroup:FlxGroup;
+    var iridaLogo:FunkinSprite;
+    var iridaStart:FunkinSprite;
+    var built:Bool = false;
+    var warningDismissed:Bool = false;
+
+    public function new() {
+        super("IridaTitleModule");
+    }
+
+    override function onStateChangeEnd(event) {
+        super.onStateChangeEnd(event);
+        built = false;
+        warningDismissed = false;
+        if (Std.isOfType(event.targetState, TitleState)) {
+            setupIridaStartup(cast event.targetState);
+        }
+    }
+
+    override function onUpdate(event) {
+        super.onUpdate(event);
+        if (!Std.isOfType(FlxG.state, TitleState)) return;
+        var ts:TitleState = cast FlxG.state;
+        if (!built) {
+            setupIridaStartup(ts);
+            return;
+        }
+        if (!warningDismissed) {
+            var tapped = false;
+            for (t in FlxG.touches.list) {
+                if (t.justPressed) tapped = true;
+            }
+            if (tapped || FlxG.keys.justPressed.ANY || FlxG.mouse.justPressed) {
+                warningDismissed = true;
+                FlxTween.tween(warningScreen, {alpha: 0.0}, 0.5, {
+                    onComplete: function(_) {
+                        warningScreen.visible = false;
+                        titleGroup.visible = true;
+                    }
+                });
+            }
+        }
+    }
+
+    function setupIridaStartup(ts:TitleState):Void {
+        if (built) return;
+        built = true;
+
+        for (m in ts.members) {
+            if (m != null) m.visible = false;
+        }
+
+        titleGroup = new FlxGroup();
+        titleGroup.visible = false;
+        ts.add(titleGroup);
+
+        var layers = ["bg", "pillar1", "pillar2", "pillar3", "pillaredge", "pillarmid", "spikes", "vignette"];
+        for (name in layers) {
+            var sp = new FunkinSprite(0, 0).loadGraphic(Paths.image("menus/title/" + name));
+            sp.setGraphicSize(FlxG.width, FlxG.height);
+            sp.updateHitbox();
+            sp.screenCenter();
+            titleGroup.add(sp);
+        }
+
+        iridaLogo = new FunkinSprite(0, 20).loadGraphic(Paths.image("menus/title/logo"));
+        iridaLogo.scale.set(0.65, 0.65);
+        iridaLogo.updateHitbox();
+        iridaLogo.screenCenter(0x01);
+        titleGroup.add(iridaLogo);
+        FlxTween.tween(iridaLogo, {y: iridaLogo.y + 18}, 1.8, {type: 4, ease: FlxEase.sineInOut});
+
+        iridaStart = new FunkinSprite(0, FlxG.height - 150).loadGraphic(Paths.image("menus/title/start"));
+        iridaStart.scale.set(0.75, 0.75);
+        iridaStart.updateHitbox();
+        iridaStart.screenCenter(0x01);
+        titleGroup.add(iridaStart);
+        FlxTween.tween(iridaStart, {alpha: 0.35}, 0.9, {type: 4, ease: FlxEase.sineInOut});
+
+        warningScreen = new FunkinSprite(0, 0).loadGraphic(Paths.image("menus/warning/danger"));
+        warningScreen.setGraphicSize(FlxG.width, FlxG.height);
+        warningScreen.updateHitbox();
+        warningScreen.screenCenter();
+        warningScreen.alpha = 0.0;
+        ts.add(warningScreen);
+        FlxTween.tween(warningScreen, {alpha: 1.0}, 0.5);
+    }
+}
