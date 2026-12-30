@@ -1,0 +1,31 @@
+import funkin.modding.module.Module;
+import funkin.ui.mainmenu.MainMenuState;
+import funkin.graphics.FunkinSprite;
+import funkin.Paths;
+import flixel.FlxG;
+import flixel.tweens.FlxTween;
+import Std;
+
+class IridaMainMenuModule extends Module {
+    var styled:Bool = false;
+    public function new() { super("IridaMainMenuModule"); }
+    override function onStateChangeEnd(e) {
+        super.onStateChangeEnd(e);
+        styled = false;
+        if (Std.isOfType(e.targetState, MainMenuState)) styleMenu(cast e.targetState);
+    }
+    function styleMenu(ms:MainMenuState):Void {
+        if (styled) return;
+        styled = true;
+        for (name in ["background", "disc", "frame", "spikesbottom", "spikestop"]) {
+            var sp = new FunkinSprite(0, 0).loadGraphic(Paths.image("menus/main/" + name));
+            if (name == "disc") {
+                sp.scale.set(0.75, 0.75); sp.updateHitbox(); sp.setPosition(-120, (FlxG.height - sp.height) * 0.5);
+                FlxTween.angle(sp, 0, 360, 18.0, {type: 2});
+            } else {
+                sp.setGraphicSize(FlxG.width, FlxG.height); sp.updateHitbox(); sp.screenCenter();
+            }
+            ms.insert(1, sp);
+        }
+    }
+}

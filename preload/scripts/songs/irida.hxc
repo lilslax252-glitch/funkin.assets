@@ -2,6 +2,7 @@ import funkin.play.song.Song;
 import funkin.play.PlayState;
 import funkin.play.character.CharacterDataParser;
 import funkin.play.character.CharacterType;
+import funkin.play.notes.notestyle.NoteStyleRegistry;
 import funkin.play.cutscene.VideoCutscene;
 import funkin.Paths;
 import openfl.Assets;
@@ -11,17 +12,22 @@ class IridaSong extends Song {
     var done:Array<Int> = [];
     public function new() { super("irida"); }
     override function onCountdownStart(e) { super.onCountdownStart(e); e.cancel(); }
-    override function onSongRetry(e) { super.onSongRetry(e); done = []; setPhase("p1", 0.9); }
+    override function onSongRetry(e) { super.onSongRetry(e); done = []; setPhase("p1", 0.9, "irida-puppet"); }
 
     function vid(p:String):Void {
         var f = Paths.file(p);
         if (Assets.exists(f)) VideoCutscene.play(f);
     }
 
-    function setPhase(pre:String, zoom:Float):Void {
+    function setPhase(pre:String, zoom:Float, nsId:String):Void {
         var st = PlayState.instance;
         if (st == null || st.currentStage == null) return;
         st.defaultCamZoom = zoom;
+        var ns = NoteStyleRegistry.instance.fetchEntry(nsId);
+        if (ns != null) {
+            if (st.playerStrumline != null) st.playerStrumline.noteStyle = ns;
+            if (st.opponentStrumline != null) st.opponentStrumline.noteStyle = ns;
+        }
         for (k in st.currentStage.namedProps.keys()) {
             var sp = st.currentStage.getNamedProp(k);
             if (sp == null) continue;
@@ -44,21 +50,21 @@ class IridaSong extends Song {
         done.push(s);
         switch (s) {
             case 1: vid("videos/irida/intro.mp4");
-            case 194: setPhase("p2", 0.85); swap(CharacterType.BF, "Marvin_Irida.Void", 1025, -95);
+            case 194: setPhase("p2", 0.85, "irida"); swap(CharacterType.BF, "Marvin_Irida.Void", 1025, -95);
             case 196: swap(CharacterType.DAD, "Jeffy_Irida", -105, -285);
             case 230: swap(CharacterType.BF, "Marvin_Irida", 1025, -95);
             case 248: vid("videos/irida/p2-intro.mp4");
-            case 846: setPhase("p3", 0.85); swap(CharacterType.DAD, "Jeffy_Cartoon", -675, -455);
+            case 846: setPhase("p3", 0.85, "irida-cartoon"); swap(CharacterType.DAD, "Jeffy_Cartoon", -675, -455);
             case 848: swap(CharacterType.BF, "Marvin_Cartoon", 625, -580);
-            case 1057: setPhase("p4", 0.85); swap(CharacterType.DAD, "Jeffy_Cartoon.Evil", -630, -520);
+            case 1057: setPhase("p4", 0.85, "irida-cartoon-evil"); swap(CharacterType.DAD, "Jeffy_Cartoon.Evil", -630, -520);
             case 1058: swap(CharacterType.BF, "Marvin_Cartoon.Evil", 700, -455);
             case 1180: vid("videos/irida/p5-intro.mp4");
-            case 1203: setPhase("p5", 0.78); swap(CharacterType.DAD, "Jeffy_Piano", 810, 470);
+            case 1203: setPhase("p5", 0.78, "irida-piano"); swap(CharacterType.DAD, "Jeffy_Piano", 810, 470);
             case 1205: swap(CharacterType.BF, "Marvin_Piano", 3280, 620);
             case 1223: swap(CharacterType.DAD, "Jeffy_Piano.Kick", 810, 470);
             case 1225: swap(CharacterType.BF, "Marvin_Piano.Kicked", 3280, 620);
             case 1731: vid("videos/irida/lyrics.mp4");
-            case 1742: setPhase("p7", 0.72); swap(CharacterType.DAD, "Jeffy_Breakdown", 3160, 3060);
+            case 1742: setPhase("p7", 0.72, "irida-beast"); swap(CharacterType.DAD, "Jeffy_Breakdown", 3160, 3060);
             case 1744: swap(CharacterType.BF, "Marvin_Breakdown", 4424, 3500);
             case 2360: vid("videos/irida/ending.mp4");
         }

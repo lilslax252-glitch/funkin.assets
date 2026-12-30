@@ -400,6 +400,78 @@
       "alpha": 0.0
     },
     {
+      "name": "p7_Fog",
+      "assetPath": "stages/p7/P7_Fog",
+      "position": [
+        2400,
+        2400
+      ],
+      "zIndex": 270,
+      "scroll": [
+        1.05,
+        1.05
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0
+    },
+    {
+      "name": "p2_Bunny",
+      "assetPath": "stages/p2/P2_Bunny",
+      "position": [
+        -520,
+        -450
+      ],
+      "zIndex": 29,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "BoppinLeft instance",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
+    },
+    {
+      "name": "p5_Bunny",
+      "assetPath": "stages/p5/P5_Bunny",
+      "position": [
+        600,
+        120
+      ],
+      "zIndex": 65,
+      "scroll": [
+        0.9,
+        0.9
+      ],
+      "scale": [
+        1.0,
+        1.0
+      ],
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Symbol",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
+    },
+    {
       "name": "p7_Hills",
       "assetPath": "stages/p7/P7_Hills",
       "position": [
@@ -415,7 +487,16 @@
         1.0,
         1.0
       ],
-      "alpha": 0.0
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Hills",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
     },
     {
       "name": "p7_Ground",
@@ -433,7 +514,16 @@
         1.0,
         1.0
       ],
-      "alpha": 0.0
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Ground",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
     },
     {
       "name": "p7_Ledge",
@@ -451,25 +541,43 @@
         1.0,
         1.0
       ],
-      "alpha": 0.0
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "Ledge",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
     },
     {
-      "name": "p7_Fog",
-      "assetPath": "stages/p7/P7_Fog",
+      "name": "p7_JeffyWords",
+      "assetPath": "stages/p7/P7_JeffyWords",
       "position": [
-        2400,
-        2400
+        2700,
+        2550
       ],
-      "zIndex": 270,
+      "zIndex": 275,
       "scroll": [
-        1.05,
-        1.05
+        0.95,
+        0.95
       ],
       "scale": [
         1.0,
         1.0
       ],
-      "alpha": 0.0
+      "alpha": 0.0,
+      "startingAnimation": "idle",
+      "animations": [
+        {
+          "name": "idle",
+          "prefix": "FirstWord",
+          "looped": true,
+          "frameRate": 24
+        }
+      ]
     }
   ],
   "characters": {
